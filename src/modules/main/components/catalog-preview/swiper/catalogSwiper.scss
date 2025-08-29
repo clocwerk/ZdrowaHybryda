@@ -1,0 +1,26 @@
+.catalog__slide-item {
+  width: 100%;
+  border-top: 8px solid #2b6ed2;
+  img {
+    object-fit: cover;
+    width: 100%;
+  }
+}
+.catalog__slider-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f6f6f4;
+  margin-top: 19px;
+  &-label {
+    color: #0d0d0d;
+    font-weight: 600;
+    line-height: 1.5;
+    font-size: 14px;
+  }
+  &-price {
+    font-weight: 600;
+    line-height: 1.5;
+    font-size: 20px;
+  }
+}

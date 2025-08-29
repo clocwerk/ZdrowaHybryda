@@ -1,0 +1,188 @@
+[
+  {
+    "id": 1,
+    "images": [
+      "../../../../../../public/img/catalog/Frame1.png",
+      "../../../../../../public/img/catalog/Frame1321315099.png",
+      "../../../../../../public/img/catalog/Frame1321315100.png"
+    ],
+    "name": "ZH FREEZER",
+    "price": "99",
+    "label": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "quantity": 11,
+    "serial": 23432554542,
+    "features": [
+      {
+        "title": "Materiał",
+        "description": "Wysokiej jakości stal nierdzewna"
+      },
+      {
+        "title": "Waga",
+        "description": "1.5 kg"
+      },
+      {
+        "title": "Gwarancja",
+        "description": "24 miesiące"
+      },
+      {
+        "title": "Kompatybilność",
+        "description": "Pasuje do modeli A, B, C"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "images": [
+      "../../../../../../public/img/catalog/Frame1.png",
+      "../../../../../../public/img/catalog/Frame1321315099.png",
+      "../../../../../../public/img/catalog/Frame1321315100.png"
+    ],
+    "name": "ZH FREEZER",
+    "price": "99",
+    "label": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "quantity": 11,
+    "serial": 23432554542,
+    "features": [
+      {
+        "title": "Materiał",
+        "description": "Wysokiej jakości stal nierdzewna"
+      },
+      {
+        "title": "Waga",
+        "description": "1.5 kg"
+      },
+      {
+        "title": "Gwarancja",
+        "description": "24 miesiące"
+      },
+      {
+        "title": "Kompatybilność",
+        "description": "Pasuje do modeli A, B, C"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "images": [
+      "../../../../../../public/img/catalog/Frame1.png",
+      "../../../../../../public/img/catalog/Frame1321315099.png",
+      "../../../../../../public/img/catalog/Frame1321315100.png"
+    ],
+    "name": "ZH FREEZER",
+    "price": "99",
+    "label": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "quantity": 11,
+    "serial": 23432554542,
+    "features": [
+      {
+        "title": "Materiał",
+        "description": "Wysokiej jakości stal nierdzewna"
+      },
+      {
+        "title": "Waga",
+        "description": "1.5 kg"
+      },
+      {
+        "title": "Gwarancja",
+        "description": "24 miesiące"
+      },
+      {
+        "title": "Kompatybilność",
+        "description": "Pasuje do modeli A, B, C"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "images": [
+      "../../../../../../public/img/catalog/Frame1.png",
+      "../../../../../../public/img/catalog/Frame1321315099.png",
+      "../../../../../../public/img/catalog/Frame1321315100.png"
+    ],
+    "name": "ZH FREEZER",
+    "price": "99",
+    "label": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "quantity": 11,
+    "serial": 23432554542,
+    "features": [
+      {
+        "title": "Materiał",
+        "description": "Wysokiej jakości stal nierdzewna"
+      },
+      {
+        "title": "Waga",
+        "description": "1.5 kg"
+      },
+      {
+        "title": "Gwarancja",
+        "description": "24 miesiące"
+      },
+      {
+        "title": "Kompatybilność",
+        "description": "Pasuje do modeli A, B, C"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "images": [
+      "../../../../../../public/img/catalog/Frame1.png",
+      "../../../../../../public/img/catalog/Frame1321315099.png",
+      "../../../../../../public/img/catalog/Frame1321315100.png"
+    ],
+    "name": "ZH FREEZER",
+    "price": "99",
+    "label": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "quantity": 11,
+    "serial": 23432554542,
+    "features": [
+      {
+        "title": "Materiał",
+        "description": "Wysokiej jakości stal nierdzewna"
+      },
+      {
+        "title": "Waga",
+        "description": "1.5 kg"
+      },
+      {
+        "title": "Gwarancja",
+        "description": "24 miesiące"
+      },
+      {
+        "title": "Kompatybilność",
+        "description": "Pasuje do modeli A, B, C"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "images": [
+      "../../../../../../public/img/catalog/Frame1.png",
+      "../../../../../../public/img/catalog/Frame1321315099.png",
+      "../../../../../../public/img/catalog/Frame1321315100.png"
+    ],
+    "name": "ZH FREEZER",
+    "price": "99",
+    "label": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "quantity": 11,
+    "serial": 23432554542,
+    "features": [
+      {
+        "title": "Materiał",
+        "description": "Wysokiej jakości stal nierdzewna"
+      },
+      {
+        "title": "Waga",
+        "description": "1.5 kg"
+      },
+      {
+        "title": "Gwarancja",
+        "description": "24 miesiące"
+      },
+      {
+        "title": "Kompatybilność",
+        "description": "Pasuje do modeli A, B, C"
+      }
+    ]
+  }
+]

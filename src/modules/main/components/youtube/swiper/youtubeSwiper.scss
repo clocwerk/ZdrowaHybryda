@@ -1,0 +1,17 @@
+.youtube__slide-item {
+  width: 100%;
+  img {
+    object-fit: cover;
+    width: 100%;
+  }
+}
+.youtube__slider-info {
+  padding: 24px;
+  background-color: #f6f6f4;
+  &-label {
+    color: #0d0d0d;
+    font-weight: 600;
+    line-height: 1.5;
+    font-size: 14px;
+  }
+}

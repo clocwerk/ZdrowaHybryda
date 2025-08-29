@@ -1,0 +1,44 @@
+@import "../base/colors";
+
+.footer-section {
+  width: 100%;
+  background-color: $dark-blue;
+  color: white;
+}
+.footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 58px;
+  padding-top: 58px;
+
+  &__text-first {
+    color: rgba(255, 255, 255, 0.72);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: -2%;
+  }
+  &__text-second {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
+  &-margin8 {
+    margin-bottom: 8px;
+  }
+  &-margin12 {
+    margin-bottom: 12px;
+  }
+  &-margin32 {
+    margin-bottom: 32px;
+  }
+}
+.footer__text-first-media {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 6px;
+}
