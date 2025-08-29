@@ -1,7 +1,8 @@
 [
   {
     "id": 1,
-    "img": "../../../../../../public/img/image9.png",
+    "img": "/public/img/image9.png",
+
     "label": "Przeróbka baterii trakcyjnej/ Modification hv battery Lexus LS600H"
   },
   {

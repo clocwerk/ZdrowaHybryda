@@ -21,7 +21,10 @@ export default function MySwiper({ slides, navigationRef }) {
       {slides.map((slide) => (
         <SwiperSlide key={slide.id}>
           <div className="youtube__slide-item">
-            <img src={slide.img} alt={slide.label} />
+            <img
+              src={`${import.meta.env.BASE_URL}${slide.img}`}
+              alt={slide.label}
+            />
             <div className="youtube__slider-info">
               <p className="youtube__slider-info-label">{slide.label}</p>
             </div>

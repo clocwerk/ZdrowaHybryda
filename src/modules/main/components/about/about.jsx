@@ -1,4 +1,5 @@
 import "./about.scss";
+import map from "../../../../../public/img/map.png";
 export const About = () => {
   return (
     <div className="section">
@@ -57,7 +58,7 @@ export const About = () => {
           <button className="about__left-contact">Skontaktuj się z nami</button>
         </div>
         <div className="about__right">
-          <img src="../../../../../public/img/map.png" alt="" />
+          <img src={map} alt="" />
         </div>
       </div>
     </div>
