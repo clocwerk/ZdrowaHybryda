@@ -98,3 +98,8 @@ table {
 .layout {
   width: 100%;
 }
+@media (max-width: 768px) {
+  .container {
+    padding: 0 32px;
+  }
+}

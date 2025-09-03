@@ -1,8 +1,6 @@
-@import "../base/colors";
-
 .footer-section {
   width: 100%;
-  background-color: $dark-blue;
+  background-color: #274e8b;
   color: white;
 }
 .footer {
@@ -12,6 +10,14 @@
   gap: 20px;
   padding-bottom: 58px;
   padding-top: 58px;
+
+  &-flex {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    min-width: 120px;
+  }
 
   &__text-first {
     color: rgba(255, 255, 255, 0.72);
@@ -41,4 +47,26 @@
   align-items: center;
   justify-content: left;
   gap: 6px;
+
+  a {
+    vertical-align: middle;
+    height: 100%;
+
+    // display: flex;
+    // align-items: center;
+    // justify-content: left;
+    text-align: center;
+    transition: transform 0.3s ease;
+
+    cursor: pointer;
+
+    &:hover {
+      transform: scale(1.2);
+    }
+  }
+}
+@media (max-width: 768px) {
+  .footer {
+    flex-wrap: wrap;
+  }
 }

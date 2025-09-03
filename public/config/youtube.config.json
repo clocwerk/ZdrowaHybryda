@@ -1,32 +1,32 @@
 [
   {
     "id": 1,
-    "img": "../../../../../../public/img/image9.png",
+    "img": "/img/image9.png",
     "label": "Przeróbka baterii trakcyjnej/ Modification hv battery Lexus LS600H"
   },
   {
     "id": 2,
-    "img": "../../../../../../public/img/image13.png",
+    "img": "/img/image13.png",
     "label": "Przeróbka baterii trakcyjnej/ Modification hv battery Lexus LS600H"
   },
   {
     "id": 3,
-    "img": "../../../../../../public/img/image9.png",
+    "img": "/img/image9.png",
     "label": "Przeróbka baterii trakcyjnej/ Modification hv battery Lexus LS600H"
   },
   {
     "id": 4,
-    "img": "../../../../../../public/img/image9.png",
+    "img": "/img/image9.png",
     "label": "Przeróbka baterii trakcyjnej/ Modification hv battery Lexus LS600H"
   },
   {
     "id": 5,
-    "img": "../../../../../../public/img/image13.png",
+    "img": "/img/image13.png",
     "label": " hv battery Lexus LS600H"
   },
   {
     "id": 6,
-    "img": "../../../../../../public/img/image9.png",
+    "img": "/img/image9.png",
     "label": "Przeróbka baterii trakcyjnej/ Modification hv battery Lexus LS600H"
   }
 ]

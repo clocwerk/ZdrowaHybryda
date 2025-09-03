@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "img": "../../../../../../public/img/car.png",
+    "img": "/img/car.png",
     "date": "12.05.2024",
     "title": "Tytuł wiadomości",
     "price": "99",
@@ -11,7 +11,7 @@
   },
   {
     "id": 2,
-    "img": "../../../../../../public/img/image2.png",
+    "img": "/img/car.png",
     "date": "12.05.2024",
     "title": "Tytuł wiadomości",
     "price": "99",
@@ -22,7 +22,7 @@
   },
   {
     "id": 3,
-    "img": "../../../../../../public/img/image3.png",
+    "img": "/img/car.png",
     "date": "12.05.2024",
     "title": "Tytuł wiadomości",
     "price": "99",
@@ -33,7 +33,7 @@
   },
   {
     "id": 4,
-    "img": "../../../../../../public/img/image4.png",
+    "img": "/img/car.png",
     "date": "12.05.2024",
     "title": "Tytuł wiadomości",
     "price": "99",
@@ -44,7 +44,7 @@
   },
   {
     "id": 5,
-    "img": "../../../../../../public/img/image2.png",
+    "img": "/img/car.png",
     "date": "12.05.2024",
     "title": "Tytuł wiadomości",
     "price": "99",
@@ -55,7 +55,7 @@
   },
   {
     "id": 6,
-    "img": "../../../../../../public/img/image4.png",
+    "img": "/img/car.png",
     "date": "12.05.2024",
     "title": "Tytuł wiadomości",
     "price": "99",
@@ -66,7 +66,7 @@
   },
   {
     "id": 7,
-    "img": "../../../../../../public/img/image3.png",
+    "img": "/img/car.png",
     "date": "12.05.2024",
     "title": "Tytuł wiadomości",
     "price": "99",

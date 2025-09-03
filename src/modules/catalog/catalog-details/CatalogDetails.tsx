@@ -1,5 +1,6 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import catalogData from "../../../../public/config/katalog.config.json";
+import GallerySwiper from "./test";
 
 import "./catalogDetails.scss";
 import { PageLayout } from "../../../core/components/layouts/layout";
@@ -15,12 +16,21 @@ export const CatalogDetails = () => {
       children={
         <div className="catalog-details__section">
           <div className="catalog-details__container">
-            <p className="catalog-details__container-path">
-              Dom / Usługi / <span>{catalogPost.name}</span>{" "}
-            </p>
+            <div className="catalog-details__container-path">
+              <Link to="/">
+                <p>Dom /</p>
+              </Link>
+              <Link to="/">
+                <p>Katalog /</p>
+              </Link>
+              <p>
+                <span>{catalogPost.name}</span>
+              </p>
+            </div>
             <div className="catalog-details__content">
               <div className="catalog-details__left">
-                <img src={catalogPost.images[0]} alt="" />
+                <GallerySwiper id={id} />
+                {/* <img src={catalogPost.images[0]} alt="" /> */}
               </div>
               <div className="catalog-details__right">
                 <h3 className="catalog-details__right-title">
@@ -45,7 +55,10 @@ export const CatalogDetails = () => {
                 <div className="catalog-details__right-features">
                   <p>Сechy</p>
                   {catalogPost.features.map((feature) => (
-                    <div className="catalog-details__right-feature">
+                    <div
+                      key={feature.title}
+                      className="catalog-details__right-feature"
+                    >
                       <p>{feature.title}</p>
                       <p>{feature.description}</p>
                     </div>

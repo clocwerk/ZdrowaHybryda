@@ -19,10 +19,10 @@
       line-height: 1.5;
       background: white;
       color: black;
-      padding: 12px 24px;
+      width: 148px;
+      padding: 12px 11px 11px 12px;
       border: 1px solid #2b6ed2;
       cursor: pointer;
-      font-size: 16px;
       position: relative;
       transition: all 0.3s ease, color 0.3s ease;
 
@@ -68,6 +68,10 @@
   padding: 24px;
   max-height: 342px;
 
+  &-content {
+    height: 180px;
+  }
+
   &-date {
     margin-top: 16px;
     font-weight: 300;
@@ -85,12 +89,17 @@
     font-weight: 300;
     font-size: 14px;
     line-height: 1.5;
+    display: block;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
   &-img {
     height: 160px;
     img {
-      object-fit: cover;
+      object-fit: fill;
       width: 100%;
       height: 100%;
       display: block;
@@ -101,4 +110,10 @@
   max-width: 1440px;
   margin: 0 auto;
   padding: 0 0 105px;
+}
+
+@media (max-width: 768px) {
+  .blog-container {
+    padding: 65px 32px 0;
+  }
 }

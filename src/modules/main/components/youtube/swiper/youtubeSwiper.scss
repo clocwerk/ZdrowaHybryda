@@ -1,17 +1,30 @@
 .youtube__slide-item {
   width: 100%;
+  cursor: pointer;
+  position: relative;
   img {
     object-fit: cover;
     width: 100%;
+  }
+  svg {
+    position: absolute;
+    top: 131px;
+    left: 50%;
   }
 }
 .youtube__slider-info {
   padding: 24px;
   background-color: #f6f6f4;
+  height: 90px;
   &-label {
     color: #0d0d0d;
     font-weight: 600;
     line-height: 1.5;
     font-size: 14px;
+    display: block;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 }

@@ -1,5 +1,5 @@
 import React from "react";
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import blogData from "../../../../public/config/blog.config.json";
 import "./servicesDetails.scss";
 import { PageLayout } from "../../../core/components/layouts/layout";
@@ -17,38 +17,55 @@ export const ServicesDetails = () => {
       children={
         <div className="services-details__section">
           <div className="services-details__container">
-            <p className="services-details__container-path">
-              Dom / Usługi / <span>{blogPost.title}</span>{" "}
-            </p>
+            <div className="services-details__container-path">
+              <Link to="/">
+                <p>Dom /</p>
+              </Link>
+
+              <Link to="/">
+                <p>Usługi /</p>
+              </Link>
+              <p>
+                <span>{blogPost.title}</span>
+              </p>
+            </div>
+
             <div className="services-details__content">
               <div className="services-details__left">
                 <img src={blogPost.img} alt="" />
               </div>
               <div className="services-details__right">
-                <h3 className="services-details__right-title">
-                  {blogPost.title}
-                </h3>
-                <p className="services-details__right-error">
-                  Numer błędu: <span>{blogPost.error}</span>
-                </p>
-                <p className="services-details__right-brand">
-                  Marka samochodu: <span>{blogPost.brand}</span>
-                </p>
-                <p className="services-details__right-price">
-                  {blogPost.price}
+                <div className="services-details__right-info">
+                  <h3 className="services-details__right-title">
+                    {blogPost.title}
+                  </h3>
+                  <p className="services-details__right-error">
+                    Numer błędu: <span>{blogPost.error}</span>
+                  </p>
+                  <p className="services-details__right-brand">
+                    Marka samochodu: <span>{blogPost.brand}</span>
+                  </p>
+                  <p className="services-details__right-price">
+                    {blogPost.price}
 
-                  <span>-</span>
-                  {blogPost.price}
-                  <span>zl</span>
-                </p>
-                <p className="services-details__right-label">
-                  {blogPost.label}
-                </p>
+                    <span>-</span>
+                    {blogPost.price}
+                    <span>zl</span>
+                  </p>
+                  <p className="services-details__right-label">
+                    {blogPost.label}
+                  </p>
+                </div>
                 <div className="services-details__right-button">
                   <button className="services-details__right-button-contact">
                     Skontaktuj się z nami
                   </button>
-                  <button className="services-details__right-button-youtube">
+                  <button
+                    onClick={() =>
+                      window.open("https://www.youtube.com", "_blank")
+                    }
+                    className="services-details__right-button-youtube"
+                  >
                     <svg
                       width="22"
                       height="15"

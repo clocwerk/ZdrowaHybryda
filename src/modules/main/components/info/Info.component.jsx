@@ -1,13 +1,31 @@
+import { Swiper, SwiperSlide } from "swiper/react";
 import "./info.scss";
+import { useRef } from "react";
+import "swiper/css";
+import info from "../../../../../public/config/info.config.json";
 
 export const Info = () => {
+  const swiperRef = useRef(null);
+
   return (
     <div className="info-section">
       <div className="info-container">
         <div className="info__img">
-          <img src="../../../../../public/img/info.png" alt="" />
+          <Swiper
+            slidesPerView={1}
+            loop={true}
+            onSwiper={(swiper) => (swiperRef.current = swiper)}
+          >
+            {info.map((slide) => (
+              <SwiperSlide key={slide.id}>
+                <div>
+                  <img src={slide.img} alt={slide.label} />
+                </div>
+              </SwiperSlide>
+            ))}
+          </Swiper>
         </div>
-        <div>
+        <div style={{ zIndex: 5 }}>
           <h3>O nas</h3>
           <p>
             Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
@@ -28,7 +46,10 @@ export const Info = () => {
             torquent per conubia nostra inceptos himenaeos.
           </p>
           <div className="info__buttons">
-            <button className="info__buttons-swiper">
+            <button
+              onClick={() => swiperRef.current?.slidePrev()}
+              className="info__buttons-swiper"
+            >
               <svg
                 width="20"
                 height="13"
@@ -47,7 +68,10 @@ export const Info = () => {
                 />
               </svg>
             </button>
-            <button className="info__buttons-swiper">
+            <button
+              onClick={() => swiperRef.current?.slideNext()}
+              className="info__buttons-swiper"
+            >
               <svg
                 width="20"
                 height="13"

@@ -3,7 +3,7 @@
   margin: 0 auto;
   padding: 100px 64px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   gap: 44px;
   h3 {
@@ -17,6 +17,9 @@
     font-size: 14px;
     line-height: 1.5;
   }
+  p:not(:last-of-type) {
+    margin-bottom: 20px;
+  }
 }
 .info-section {
   width: 100%;
@@ -26,6 +29,7 @@
   display: flex;
   justify-content: left;
   align-items: center;
+  z-index: 5;
   gap: 16px;
   margin: 27px 0;
   &-swiper {
@@ -87,6 +91,7 @@
     font-size: 16px;
     position: relative;
     transition: all 0.3s ease, color 0.3s ease;
+    z-index: 3;
 
     &:hover {
       background: #f6f6f4;
@@ -123,6 +128,7 @@
   &::after {
     content: "";
     position: absolute;
+    z-index: 2;
     left: -65px;
     top: -15px;
     width: 200px;
@@ -134,6 +140,8 @@
   &::before {
     content: "";
     position: absolute;
+    z-index: 2;
+
     right: -65px;
     bottom: -17px;
     width: 200px;
@@ -144,5 +152,22 @@
   }
   img {
     object-fit: cover;
+  }
+}
+@media (max-width: 768px) {
+  .info-container {
+    overflow: hidden;
+    flex-wrap: wrap;
+    padding: 65px 32px;
+  }
+  .info__img {
+    &::after {
+      top: -50px;
+      width: 100px;
+    }
+    &::before {
+      bottom: -50px;
+      width: 100px;
+    }
   }
 }

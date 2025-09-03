@@ -39,15 +39,44 @@ export const About = () => {
           <h1>
             Przedłuż życie <span>baterii trakcyjnej</span> w swoim aucie
           </h1>
-          <img
-            className="about__left-media"
-            src="../../../../../public/img/media.png"
-            alt=""
-          />
+
+          <div className="about__left-media">
+            <div>
+              <img src="img/hero-soc/whats-app.svg" alt="" />
+              <img src="img/hero-soc/viber.svg" alt="" />
+              <img src="img/hero-soc/telegram.svg" alt="" />
+              <img src="img/hero-soc/facebook.svg" alt="" />
+            </div>
+            <div>
+              <img src="img/hero-soc/messager.svg" alt="" />
+              <img src="img/hero-soc/instagram.svg" alt="" />
+              <img src="img/hero-soc/youtube.svg" alt="" />
+              <img src="img/hero-soc/tiktok.svg" alt="" />
+            </div>
+          </div>
+
           <div className="about__left-links">
-            <button>+48 884 134 264</button>
-            <button>+48 884 134 264</button>
-            <button>info@zdrowahybryda.pl</button>
+            <a
+              href="tel:+48 884 134 264"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <button>+48 884 134 264</button>
+            </a>
+            <a
+              href="tel:+48 884 134 264"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <button>+48 884 134 264</button>
+            </a>
+            <a
+              href="mailto:info@zdrowahybryda.pl"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <button>info@zdrowahybryda.pl</button>
+            </a>
           </div>
           <p className="about__left-label">
             Zapraszamy na darmową komputerową diagnostykę, pozwoli to
@@ -57,7 +86,7 @@ export const About = () => {
           <button className="about__left-contact">Skontaktuj się z nami</button>
         </div>
         <div className="about__right">
-          <img src="../../../../../public/img/map.png" alt="" />
+          <img src="img/map.png" alt="" />
         </div>
       </div>
     </div>

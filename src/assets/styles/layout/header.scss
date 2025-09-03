@@ -16,9 +16,12 @@
     justify-content: center;
     align-items: center;
     text-transform: uppercase;
+    margin-left: 40px;
+
     a {
       font-weight: 400;
       font-size: 16px;
+      margin-right: 40px;
     }
     a:not(:last-of-type) {
       margin-right: 30px;
@@ -26,5 +29,117 @@
     select {
       margin-left: 40px;
     }
+  }
+  &-lang {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: white;
+    border-radius: 21px;
+    padding: 6px 7px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #f6f6f4;
+    font-weight: 700;
+    width: 57px;
+    height: 31px;
+
+    text-align: center;
+  }
+}
+.header-burger {
+  display: none;
+  flex-direction: column;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  span {
+    width: 25px;
+    height: 3px;
+    background-color: black;
+    border-radius: 2px;
+    transition: 0.3s;
+  }
+}
+
+.header-burger.open span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+
+.header-burger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.header-burger.open span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+.mobile-menu {
+  z-index: 40;
+  background-color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: absolute;
+  top: 78px;
+  left: 0;
+  right: 0;
+  display: none;
+  flex-direction: column;
+  padding: 16px;
+  gap: 10px;
+
+  a {
+    font-weight: 400;
+    font-size: 26px;
+    text-transform: uppercase;
+  }
+}
+
+.mobile-menu a {
+  text-decoration: none;
+}
+
+.mobile-menu.open {
+  display: none;
+
+  .header-lang {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: white;
+    border-radius: 21px;
+    padding: 6px 7px;
+    font-size: 26px;
+    cursor: pointer;
+    background-color: #f6f6f4;
+    font-weight: 700;
+    width: 87px;
+    height: 61px;
+
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .header {
+    padding: 28px 32px;
+  }
+  .header-burger {
+    display: flex;
+  }
+
+  .header-links {
+    display: none;
+  }
+  .mobile-menu.open {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
   }
 }

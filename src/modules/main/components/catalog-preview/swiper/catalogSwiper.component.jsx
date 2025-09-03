@@ -16,8 +16,18 @@ export default function CatalogSwiper({ slides, navigationRef }) {
         swiperRef.current = swiper;
         if (navigationRef) navigationRef.current = swiper;
       }}
-      slidesPerView={4}
       spaceBetween={32}
+      breakpoints={{
+        320: {
+          slidesPerView: 2,
+        },
+        768: {
+          slidesPerView: 3,
+        },
+        1024: {
+          slidesPerView: 4,
+        },
+      }}
     >
       {slides.map((slide) => (
         <SwiperSlide key={slide.id}>
@@ -26,7 +36,7 @@ export default function CatalogSwiper({ slides, navigationRef }) {
               <img src={slide.images[0]} alt={slide.name} />
               <div className="catalog__slider-info">
                 <p className="catalog__slider-info-label">{slide.name}</p>
-                <p className="catalog__slider-info-price">{slide.price}</p>
+                <p className="catalog__slider-info-price">{slide.price} zl</p>
               </div>
             </div>
           </Link>
